@@ -87,7 +87,7 @@ curl http://127.0.0.1:8686/healthz
 软件开发主管与 bug 负责人：需求与验收、脱敏审计、发布把关
 </td>
 <td align="center" width="50%">
-<img src="antigravity-avatar.png" width="80" alt="反重力（Google Antigravity）"><br>
+<img src="antigravity-avatar.svg" width="80" alt="反重力（Google Antigravity）"><br>
 <strong>反重力（Google Antigravity）</strong><br>
 主力开发：功能实现、编译去痕、构建与发布
 </td>
