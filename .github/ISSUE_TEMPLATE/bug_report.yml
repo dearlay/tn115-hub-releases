@@ -1,0 +1,47 @@
+name: Bug 报告
+description: 提交 TN115 Hub 公开测试版的问题与复现步骤
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢反馈！**提交前请务必脱敏**：不要粘贴 115 Cookie、TG API_ID/API_HASH/Session、手机号、访问密码或带认证信息的代理地址。
+  - type: input
+    id: version
+    attributes:
+      label: 版本号
+      placeholder: v2.10.3-beta
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 运行环境
+      placeholder: 例如：Linux x86_64 / Docker 26.x / 浏览器版本 / 是否使用代理
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 实际现象与脱敏日志
+      placeholder: 请确认已移除所有密钥、Cookie、手机号、域名后再粘贴
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 脱敏确认
+      options:
+        - label: 我确认提交内容中不包含任何 Cookie、密钥、Session、手机号或真实公网地址
+          required: true

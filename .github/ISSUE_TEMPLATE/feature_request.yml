@@ -1,0 +1,26 @@
+name: 功能建议
+description: 对 TN115 Hub 提出体验改进或新功能想法
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 想解决什么问题
+      placeholder: 描述使用场景与痛点
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 期望方案
+      placeholder: 描述你期望的交互或行为
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 脱敏确认
+      options:
+        - label: 我确认提交内容不包含任何个人凭据或敏感信息
+          required: true
