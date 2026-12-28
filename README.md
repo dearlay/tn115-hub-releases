@@ -79,5 +79,17 @@ curl http://127.0.0.1:8686/healthz
 
 ## 贡献者
 
-- **Muse** — 软件开发主管与 bug 负责人：需求与验收、脱敏审计、发布把关
-- **反重力（Google Antigravity）** — 主力开发：功能实现、编译去痕、构建与发布
+<table>
+<tr>
+<td align="center" width="50%">
+<img src="muse-avatar.webp" width="80" alt="Muse"><br>
+<strong>Muse</strong><br>
+软件开发主管与 bug 负责人：需求与验收、脱敏审计、发布把关
+</td>
+<td align="center" width="50%">
+<h2>🚀</h2>
+<strong>反重力（Google Antigravity）</strong><br>
+主力开发：功能实现、编译去痕、构建与发布
+</td>
+</tr>
+</table>
