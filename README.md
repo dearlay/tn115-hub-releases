@@ -76,3 +76,8 @@ curl http://127.0.0.1:8686/healthz
 
 > **重要提醒**：提交日志、截图或配置前，请务必移除或打码以下敏感信息：
 > `APP_PASSWORD`、115 Cookie、Telegram `API_ID` / `API_HASH` / `Session`、手机号、代理地址中的用户名密码与公网域名。
+
+## 贡献者
+
+- **Muse** — 软件开发主管与 bug 负责人：需求与验收、脱敏审计、发布把关
+- **反重力（Google Antigravity）** — 主力开发：功能实现、编译去痕、构建与发布
